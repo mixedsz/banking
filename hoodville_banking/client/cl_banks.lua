@@ -1,4 +1,4 @@
--- svdden_banking: Bank UI management, blips, and interaction points
+-- hoodville_banking: Bank UI management, blips, and interaction points
 -- Preserves original behavior: NUI visibility, cooldowns, blip setup, and point interactions for banks
 
 local isOnCooldown = false

@@ -3,7 +3,7 @@ local framework = GetResourceState('es_extended') == 'started' and 'ESX' or GetR
 CreateThread(function ()
     if framework == 'None' then
         if Config.debug then
-            print(('^1[Svdden Banking Error]^0 %s'):format('No framework found, please make sure you have either ESX or qb-core or qbx_core running. [Stopping Resource]'))
+            print(('^1[Hoodville Banking Error]^0 %s'):format('No framework found, please make sure you have either ESX or qb-core or qbx_core running. [Stopping Resource]'))
         end
 
         StopResource(GetCurrentResourceName())
@@ -17,7 +17,7 @@ CreateThread(function ()
     end
 
     if Config.debug then
-        print(('^5[Svdden Banking Debug]^0 %s'):format('Using framework: ' .. framework .. (framework == 'QBCore' and ' or qbx_core' or '') .. ' [Starting Resource]'))
+        print(('^5[Hoodville Banking Debug]^0 %s'):format('Using framework: ' .. framework .. (framework == 'QBCore' and ' or qbx_core' or '') .. ' [Starting Resource]'))
     end
 end)
 
