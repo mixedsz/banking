@@ -1,4 +1,4 @@
--- svdden_banking: Client callback helpers
+-- hoodville_banking: Client callback helpers
 -- Provides Callbacks.Await(name, ...) -> first result, and Callbacks.Callback(name, handler, ...)
 -- Keeps original behavior: server event "__svBanking:callback:" .. name, promise-based await, and handler execution
 

@@ -1,4 +1,4 @@
--- svdden_banking: ATM interaction prompts
+-- hoodville_banking: ATM interaction prompts
 -- This thread scans for nearby ATM models defined in Config.atmModels, creates a radial point for interaction,
 -- shows prompt text on enter, opens the banking UI on key press (E / control 38), and hides UI/text on exit.
 -- Functionality preserved; comments added for clarity.

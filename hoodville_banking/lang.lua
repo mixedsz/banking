@@ -12,7 +12,7 @@ Lang = {
         withdraw_success = 'Withdrawal successful',
         deposit_success = 'Deposit successful',
         invalid_data = 'Invalid data provided to from client',
-        uncaught_error = 'An uncaught error has occurred, please contact discord.gg/svdden',
+        uncaught_error = 'An uncaught error has occurred, please contact discord.gg/hoodville',
     },
     UI = {
         currency = '$',

@@ -1,4 +1,4 @@
--- svdden_banking (server): Banking data management, transactions, and callbacks
+-- hoodville_banking (server): Banking data management, transactions, and callbacks
 -- Responsibilities:
 -- - Wait for RegisterCallback to be available, then register server callbacks
 -- - Debug logging when Config.debug is true
@@ -15,7 +15,7 @@ end
 function logDebug(message)
   local debugEnabled = Config.debug
   if debugEnabled then
-    local fmt = "^5[Svdden Banking Debug]^0 %s"
+    local fmt = "^5[Hoodville Banking Debug]^0 %s"
     print(fmt:format(message))
   end
 end

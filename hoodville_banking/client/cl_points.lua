@@ -1,4 +1,4 @@
--- svdden_banking: Simple point/zone system for proximity interactions
+-- hoodville_banking: Simple point/zone system for proximity interactions
 -- Exposes globals: CreatePoint({ coords, radius?, uid? }) -> point; DeletePoint(uid)
 -- Point fields used: Coords, radius, uid, yourInside, currentDistance, Inside(), OnEnter(), OnExit()
 
